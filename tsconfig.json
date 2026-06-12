@@ -1,0 +1,15 @@
+{
+  "$schema": "./tsconfig.schema.json",
+  "compilerOptions": {
+    "lib": ["es2023"],
+    "module": "commonjs",
+    "target": "es2023",
+    "skipLibCheck": true,
+    "rootDir": ".",
+    "outDir": "dist",
+    "types": ["node", "mocha"],
+    "verbatimModuleSyntax": false,
+    "moduleResolution": "node",
+    "ignoreDeprecations": "6.0"
+  }
+}
